@@ -53,3 +53,17 @@ Mentis fue desarrollado como una aplicación de escritorio con persistencia loca
 - **Generación de documentos:** procesamiento y exportación de información clínica en formato PDF.
 
 Esta estructura permite que la aplicación funcione de manera autónoma, sin depender de servidores externos ni de una conexión a Internet.
+
+## Seguridad y privacidad
+
+La protección de datos sensibles fue uno de los principales criterios de diseño de Mentis. Para ello, se incorporaron los siguientes mecanismos de seguridad:
+
+- **Funcionamiento local:** almacenamiento y procesamiento de información sin depender de servicios externos ni de una conexión a Internet.
+- **Cifrado AES-GCM:** protección de campos sensibles y documentos mediante cifrado autenticado.
+- **PBKDF2 con SHA-256:** derivación segura de claves para la protección de contraseñas.
+- **Windows DPAPI:** protección de claves criptográficas vinculada al usuario de Windows.
+- **Control de acceso:** autenticación mediante contraseña y bloqueo temporal ante intentos fallidos.
+- **Respaldos cifrados:** creación y restauración de copias de seguridad con mecanismos de verificación de integridad.
+- **Consultas SQL parametrizadas:** prevención de vulnerabilidades asociadas a la inyección SQL.
+
+Estas medidas fueron incorporadas con el propósito de reducir los riesgos de exposición, acceso no autorizado y pérdida de información clínica.
