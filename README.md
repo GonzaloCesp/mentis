@@ -117,3 +117,9 @@ Gestión de contraseñas, copias de seguridad y exportación de informes clínic
   <img src="capturas/09-seguridad.png" width="25%" alt="Menú de seguridad">
   <img src="capturas/10-informe-pdf.png" width="55%" alt="Informe clínico en PDF">
 </p>
+
+## Estado del proyecto
+
+Mentis se encuentra en uso desde agosto de 2026 por un profesional de la psicología. Su desarrollo permitió transformar una necesidad real en una aplicación funcional, integrando conocimientos de programación, bases de datos, diseño de interfaces y seguridad de software.
+
+Este repositorio tiene fines de documentación y presentación profesional. El código fuente y la aplicación no se distribuyen públicamente.
