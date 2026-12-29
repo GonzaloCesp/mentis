@@ -1,4 +1,4 @@
-# Mentis — Sistema de Gestión Clínica Psicológica
+# Mentis: Sistema de Gestión Clínica Psicológica
 
 **Desarrollo independiente | Agosto – octubre de 2026 | En uso desde agosto de 2026**
 
@@ -28,3 +28,16 @@ El proyecto fue desarrollado de manera individual, integrando conocimientos adqu
 - **Gestión documental:** almacenamiento de documentos asociados a las fichas clínicas.
 - **Generación de informes:** exportación automática de informes clínicos en formato PDF.
 - **Seguridad y respaldos:** autenticación, cifrado de información sensible, creación y restauración de copias de seguridad.
+
+## Tecnologías utilizadas
+
+| Tecnología | Aplicación en el proyecto |
+|---|---|
+| C# | Lenguaje principal de desarrollo. |
+| .NET Framework 4.8 | Plataforma de desarrollo y ejecución. |
+| Windows Forms | Diseño e implementación de interfaces gráficas. |
+| SQLite | Almacenamiento local de información. |
+| ADO.NET | Acceso y gestión de bases de datos. |
+| Bouncy Castle | Implementación de mecanismos de cifrado. |
+| iTextSharp | Generación de informes clínicos en PDF. |
+| Visual Studio | Entorno de desarrollo integrado. |
