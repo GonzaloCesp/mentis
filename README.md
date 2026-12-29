@@ -123,3 +123,14 @@ Gestión de contraseñas, copias de seguridad y exportación de informes clínic
 Mentis se encuentra en uso desde agosto de 2026 por un profesional de la psicología. Su desarrollo permitió transformar una necesidad real en una aplicación funcional, integrando conocimientos de programación, bases de datos, diseño de interfaces y seguridad de software.
 
 Este repositorio tiene fines de documentación y presentación profesional. El código fuente y la aplicación no se distribuyen públicamente.
+
+
+## Autor
+
+**Gonzalo Sebastián Céspedes Cuellar**
+
+Estudiante de Técnico Universitario en Programación Computacional — Universidad Mayor.
+
+- [GitHub](https://github.com/GonzaloCesp)
+- [LinkedIn](https://www.linkedin.com/in/gonzalocesp/)
+
