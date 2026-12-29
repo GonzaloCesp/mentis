@@ -67,3 +67,53 @@ La protección de datos sensibles fue uno de los principales criterios de diseñ
 - **Consultas SQL parametrizadas:** prevención de vulnerabilidades asociadas a la inyección SQL.
 
 Estas medidas fueron incorporadas con el propósito de reducir los riesgos de exposición, acceso no autorizado y pérdida de información clínica.
+
+
+## Galería de capturas
+
+### Acceso y autenticación
+
+Pantalla de inicio de sesión para el acceso a la aplicación.
+
+<p align="center">
+  <img src="capturas/01-login.png" width="65%" alt="Inicio de sesión de Mentis">
+</p>
+
+### Agenda y planificación
+
+Calendario de citas con vistas mensuales y semanales, edición de eventos y opciones de recurrencia.
+
+![Calendario mensual](capturas/02-calendario.png)
+
+![Edición de citas](capturas/03-edicion-cita.png)
+
+### Panel de seguimiento
+
+Visualización centralizada de sesiones, tareas pendientes y evaluaciones en curso.
+
+![Panel de seguimiento](capturas/04-panel-seguimiento.png)
+
+### Gestión de pacientes y fichas clínicas
+
+Administración de pacientes, antecedentes clínicos y documentación asociada.
+
+![Gestión de pacientes](capturas/05-pacientes.png)
+
+![Antecedentes clínicos](capturas/06-antecedentes-clinicos.png)
+
+### Seguimiento terapéutico y evaluación
+
+Registro de sesiones, visualización de estadísticas e instrumentos de evaluación psicológica.
+
+![Historial de sesiones](capturas/07-sesiones.png)
+
+![Evaluación psicológica](capturas/08-evaluacion.png)
+
+### Seguridad y generación de informes
+
+Gestión de contraseñas, copias de seguridad y exportación de informes clínicos en PDF.
+
+<p align="center">
+  <img src="capturas/09-seguridad.png" width="25%" alt="Menú de seguridad">
+  <img src="capturas/10-informe-pdf.png" width="55%" alt="Informe clínico en PDF">
+</p>
