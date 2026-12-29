@@ -41,3 +41,15 @@ El proyecto fue desarrollado de manera individual, integrando conocimientos adqu
 | Bouncy Castle | Implementación de mecanismos de cifrado. |
 | iTextSharp | Generación de informes clínicos en PDF. |
 | Visual Studio | Entorno de desarrollo integrado. |
+
+## Arquitectura de la aplicación
+
+Mentis fue desarrollado como una aplicación de escritorio con persistencia local de datos, utilizando una estructura modular que organiza las distintas responsabilidades del sistema.
+
+- **Interfaz de usuario:** formularios y controles desarrollados con Windows Forms.
+- **Lógica de aplicación:** gestión de operaciones, validaciones y reglas de negocio.
+- **Persistencia de datos:** base de datos relacional SQLite, mediante ADO.NET, consultas parametrizadas y transacciones.
+- **Seguridad:** componentes encargados de la autenticación, el cifrado y la gestión de respaldos.
+- **Generación de documentos:** procesamiento y exportación de información clínica en formato PDF.
+
+Esta estructura permite que la aplicación funcione de manera autónoma, sin depender de servidores externos ni de una conexión a Internet.
