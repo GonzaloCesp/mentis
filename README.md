@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo_principal.webp" width="400" alt="Logotipo de Mentis">
+  <img src="assets/logo_principal.png" width="400" alt="Logotipo de Mentis">
 </p>
 
 # Mentis: Sistema de Gestión Clínica Psicológica
