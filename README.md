@@ -113,13 +113,20 @@ Registro de sesiones, visualización de estadísticas e instrumentos de evaluaci
 
 ![Evaluación psicológica](capturas/08-evaluacion.png)
 
-### Seguridad y generación de informes
+### Seguridad
 
-Gestión de contraseñas, copias de seguridad y exportación de informes clínicos en PDF.
+Gestión de contraseñas, creación y restauración de respaldos cifrados y control de acceso a la aplicación.
 
 <p align="center">
-  <img src="capturas/09-seguridad.png" width="25%" alt="Menú de seguridad">
-  <img src="capturas/10-informe-pdf.png" width="55%" alt="Informe clínico en PDF">
+  <img src="capturas/09-seguridad.png" width="280" alt="Menú de seguridad">
+</p>
+
+### Generación de informes
+
+Exportación de informes clínicos en formato PDF, integrando los datos del paciente, el proceso terapéutico, el historial de sesiones y las evaluaciones psicométricas.
+
+<p align="center">
+  <img src="capturas/10-informe-pdf.png" width="600" alt="Informe clínico psicológico">
 </p>
 
 ## Estado del proyecto
